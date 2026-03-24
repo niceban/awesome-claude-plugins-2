@@ -7,6 +7,7 @@ Total Marketplaces: 43 | Total Plugins: 834
 Last updated: 2026-01-22 08:40 UTC
 
 ## Installation
+- [claw-army/claude-node](https://github.com/claw-army/claude-node) - Python subprocess bridge for Claude Code CLI, giving Python code direct access to Claude Code native capabilities via stream-json.
 
 1. Install CAM: `curl -fsSL https://raw.githubusercontent.com/Chat2AnyLLM/code-assistant-manager/main/install.sh | bash`
 2. Find the marketplace to install, or install all marketplace
